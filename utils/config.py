@@ -1,0 +1,15 @@
+class Config:
+
+    DATABASE_NAME = "ChronoDB"
+
+    VERSION = "1.0.0"
+
+    PAGE_SIZE = 4096
+
+    DEFAULT_POLYNOMIAL_DEGREE = 3
+
+    ENABLE_WAL = True
+
+    ENABLE_FORECASTING = True
+
+    ENABLE_ANOMALY_DETECTION = True

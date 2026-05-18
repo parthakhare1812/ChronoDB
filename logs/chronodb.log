@@ -1,0 +1,19 @@
+[2026-05-18 09:11:15,948] [INFO] [logger.py:80] ChronoDB Booting
+[2026-05-18 09:11:15,948] [INFO] [logger.py:80] Seeding ChronoDB
+[2026-05-18 09:16:34,614] [INFO] [logger.py:80] ChronoDB Booting
+[2026-05-18 09:16:34,614] [INFO] [logger.py:80] Initializing ChronoDB Engine
+[2026-05-18 09:16:34,614] [INFO] [logger.py:80] Seeding ChronoDB
+[2026-05-18 09:16:34,614] [INFO] [logger.py:80] Inserting point user_101:balance
+[2026-05-18 09:16:34,624] [INFO] [logger.py:80] Insert completed for user_101:balance
+[2026-05-18 09:16:34,624] [INFO] [logger.py:80] Inserting point user_101:balance
+[2026-05-18 09:16:34,642] [INFO] [logger.py:80] Insert completed for user_101:balance
+[2026-05-18 09:16:34,642] [INFO] [logger.py:80] Inserting point user_101:balance
+[2026-05-18 09:16:34,661] [INFO] [logger.py:80] Insert completed for user_101:balance
+[2026-05-18 09:16:34,661] [INFO] [logger.py:80] Inserting point user_101:balance
+[2026-05-18 09:16:34,678] [INFO] [logger.py:80] Insert completed for user_101:balance
+[2026-05-18 09:16:34,678] [INFO] [logger.py:80] Inserting point user_101:balance
+[2026-05-18 09:16:34,691] [INFO] [logger.py:80] Insert completed for user_101:balance
+[2026-05-18 09:16:34,691] [INFO] [logger.py:80] Running temporal queries
+[2026-05-18 09:16:34,691] [INFO] [logger.py:80] Running integral query user_101:balance
+[2026-05-18 09:16:34,725] [INFO] [logger.py:80] Reconstructing state at t=5
+[2026-05-18 09:17:05,305] [INFO] [logger.py:80] ChronoDB Execution Complete
